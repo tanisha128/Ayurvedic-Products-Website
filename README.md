@@ -1,4 +1,4 @@
-# Churna-App
+# Ayurvedic Products Web
 
 An Ayurveda E-commerce web application with a **React frontend** and **Node.js + Express + MongoDB backend**.  
 Supports product browsing, cart, order placement, authentication, and contact form with email integration.
